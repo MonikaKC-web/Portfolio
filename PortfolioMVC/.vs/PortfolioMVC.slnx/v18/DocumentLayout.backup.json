@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\views\\home\\cv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\views\\home\\cv.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\portfoliomvc.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\portfoliomvc.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|c:\\users\\hp\\onedrive\\desktop\\portfolio\\portfoliomvc\\portfoliomvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71C449CF-EAD6-5BBC-FFD4-BF61C87C5BBB}|PortfolioMVC\\PortfolioMVC.csproj|solutionrelative:portfoliomvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PortfolioMVC\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:10:16.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "PortfolioMVC\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:09:58.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PortfolioMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:09:57.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "PortfolioMVC\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T07:20:56.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PortfolioMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwA0AAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T07:20:10.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CV.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Views\\Home\\CV.cshtml",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Views\\Home\\CV.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Views\\Home\\CV.cshtml",
+              "RelativeToolTip": "PortfolioMVC\\Views\\Home\\CV.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T07:19:58.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PortfolioMVC\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T07:09:12.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PortfolioMVC",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\PortfolioMVC.csproj",
+              "RelativeDocumentMoniker": "PortfolioMVC\\PortfolioMVC.csproj",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\PortfolioMVC.csproj",
+              "RelativeToolTip": "PortfolioMVC\\PortfolioMVC.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T07:04:56.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Program.cs",
+              "RelativeDocumentMoniker": "PortfolioMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\Program.cs",
+              "RelativeToolTip": "PortfolioMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:04:25.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "PortfolioMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Portfolio\\PortfolioMVC\\PortfolioMVC\\appsettings.json",
+              "RelativeToolTip": "PortfolioMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T07:07:27.79Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

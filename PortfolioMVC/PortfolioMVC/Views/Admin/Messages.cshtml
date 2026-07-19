@@ -1,0 +1,26 @@
+﻿@model List<PortfolioMVC.Models.Contact>
+<script src="https://cdn.tailwindcss.com"></script>
+<div class="p-8">
+    <h1 class="text-3xl font-bold mb-6">Contact Messages</h1>
+    <table class="min-w-full border bg-white">
+        <thead class="bg-gray-100">
+            <tr>
+                <th class="border px-4 py-2">ID</th>
+                <th class="border px-4 py-2">Name</th>
+                <th class="border px-4 py-2">Email</th>
+                <th class="border px-4 py-2">Message</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var msg in Model)
+            {
+                <tr>
+                    <td class="border px-4 py-2">@msg.Id</td>
+                    <td class="border px-4 py-2">@msg.Name</td>
+                    <td class="border px-4 py-2">@msg.Email</td>
+                    <td class="border px-4 py-2">@msg.Message</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
